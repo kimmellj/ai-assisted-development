@@ -8,7 +8,8 @@ A practical guide for developers getting started with AI-assisted development wo
 
 This document describes a structured process for using AI tools effectively throughout the software development lifecycle. Whether you're building a new application from scratch or adding features to an existing codebase, following a deliberate process helps you get better results from AI collaboration and maintain control over your project's direction.
 
-> [!NOTE] @todo add a mermaid diagram depicting flow once it's locked in
+> [!NOTE] 
+> @todo add a mermaid diagram depicting flow once it's locked in
 
 ---
 
@@ -122,7 +123,8 @@ With a fully documented plan and a validated technology stack, the next step is 
 
 ### 3.1 Context-Window-Aware Phase Breakdown
 
-> [!NOTE] Consider describing how a developer should know what's going to fill up the context window. 
+> [!NOTE] 
+> Consider describing how a developer should know what's going to fill up the context window. 
 > Particularly with the last round of updates to the Foundation models, the context window is fairly large and
 > developer should avoid prematurely optimizing for something they are no where close to hitting. 
 
@@ -136,7 +138,8 @@ To avoid this, break the development into phases that are small enough to fit co
 
 ### 3.2 Validate Phase Order with the AI
 
-> [!NOTE] Consider just calling this a TODO list and have the AI document as such. This way you can use 
+> [!NOTE] 
+> Consider just calling this a TODO list and have the AI document as such. This way you can use 
 > Built in markdown functionality to show a "checkbox" `[ ]` `[X]`
 
 Once you have a draft breakdown of phases, ask the AI to validate the logical sequencing. The AI should verify that each phase's dependencies and prerequisites are produced by an earlier phase. No phase should assume something exists that has not been built yet.
@@ -155,7 +158,8 @@ Document each phase with enough detail that you could start a fresh AI session, 
 
 ### 3.4 Final Review of All Planning Artifacts
 
-> [!NOTE] This is really important and I think should be consider it's own phase.
+> [!NOTE] 
+> This is really important and I think should be consider it's own phase.
 > However, an approach to consider that I like to use with documenting processes is having "checkponts" between steps. 
 > Instead of being a part of Phase 3, this could be a "checkpoint" all by itself. 
 
@@ -167,7 +171,8 @@ This is your last checkpoint before development begins. If something feels off, 
 
 ## Phase 4: Documentation (Pre-Development)
 
-> [!NOTE] I need to think on this a bit but this phase feels like overkill with all of the planning and validating above. Particularly because all of the documentation should be inline with the code, unless it's user documentation for how to interface with an API for example. 
+> [!NOTE] 
+> I need to think on this a bit but this phase feels like overkill with all of the planning and validating above. Particularly because all of the documentation should be inline with the code, unless it's user documentation for how to interface with an API for example. 
 
 Before writing any code, have the AI produce official documentation for the feature or application being built. This is separate from the architecture and planning documents. It is the kind of documentation that developers or end users would reference for answers about how the application works.
 
